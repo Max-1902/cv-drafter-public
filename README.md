@@ -8,7 +8,7 @@ until the check passes. The design of your documents stays fixed. It also tracks
 your edits.
 
 <p align="center">
-  <a href="https://github.com/Max-1902/cv-drafter/releases/latest/download/CV-Drafter-mac.zip"><b>⬇ Download for Mac</b></a>
+  <a href="https://github.com/Max-1902/cv-drafter-public/releases/latest/download/CV-Drafter-mac.zip"><b>⬇ Download for Mac</b></a>
   &nbsp;·&nbsp; macOS 12 or newer · Apple Silicon and Intel
 </p>
 
@@ -16,7 +16,7 @@ your edits.
 
 ## Get started (2 minutes)
 
-1. **Download** [CV-Drafter-mac.zip](https://github.com/Max-1902/cv-drafter/releases/latest/download/CV-Drafter-mac.zip),
+1. **Download** [CV-Drafter-mac.zip](https://github.com/Max-1902/cv-drafter-public/releases/latest/download/CV-Drafter-mac.zip),
    open it, and drag **CV Drafter** into Applications.
 2. **Double-click CV Drafter.** The first start sets itself up (about 2 minutes, needs internet); after that it opens
    in seconds. macOS asks once because the app isn't from the App Store: click *Done*, then go to
@@ -24,7 +24,7 @@ your edits.
 
    Prefer no warning? Paste this into Terminal instead; it downloads and opens the same app:
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/Max-1902/cv-drafter/main/install.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/Max-1902/cv-drafter-public/main/install.sh | bash
    ```
 3. **Connect AI:** click *Install Claude*, then *Sign in with Claude* and log in with your **Claude Pro or Max**
    account. No API key, no extra bill: it runs on your plan.
@@ -169,7 +169,7 @@ prompt. The first time, macOS may ask whether Terminal (or Python) may control M
 ## Run from source
 
 ```bash
-git clone https://github.com/Max-1902/cv-drafter && cd cv-drafter
+git clone https://github.com/Max-1902/cv-drafter-public && cd cv-drafter-public
 ./run.sh              # needs uv (https://docs.astral.sh/uv/); opens http://localhost:8501
 .venv/bin/python -m pytest -q
 ./packaging/build_app.sh   # builds dist/CV Drafter.app and the download zip
